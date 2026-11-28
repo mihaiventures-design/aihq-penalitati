@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://penalitati.aihq.ro/sitemap.xml
